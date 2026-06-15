@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.local
+frontend/build/
+backend/dist/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+kubernetes/secrets/*-secret.yaml
+!kubernetes/secrets/README.md
